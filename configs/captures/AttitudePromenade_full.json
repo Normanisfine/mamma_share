@@ -1,0 +1,8 @@
+{
+  "capture_root": "../../data/dancenet3d_full/footage",
+  "cam_fps": 30,
+  "videos_subdir": "images",
+  "cams": ["0028", "0103", "0244", "0385", "0406", "0879", "1000", "1040", "1100", "1116", "1169", "1171", "1228", "1246", "1265", "1285", "1318", "1362", "1487", "1516", "1634", "1705", "1753", "1973", "2129", "2448", "2543", "4320", "8540"],
+  "calib": "../../data/dancenet3d_full/calib/AttitudePromenade.yaml",
+  "sequences": {"000": {"name": "AttitudePromenade"}}
+}

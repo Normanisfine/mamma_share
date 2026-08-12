@@ -1,0 +1,52 @@
+# Local environments and caches.
+.micromamba/
+.cache/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# DanceNet3D inputs are linked or generated locally; never commit the dataset.
+data/dancenet3d_120/
+data/dancenet3d_full/
+
+# MAMMA runtime inputs, results, and exports.
+repos/mamma/output/
+repos/mamma/outputs/
+repos/mamma/exports/
+repos/mamma/var/
+repos/mamma/logs/
+repos/mamma/landmark_outputs/
+repos/mamma/checkpoints/
+repos/mamma/gui/var/
+repos/mamma/gui/frontend/build/
+repos/mamma/gui/frontend/node_modules/
+repos/mamma/data/**
+!repos/mamma/data/.gitkeep
+!repos/mamma/data/**/.gitkeep
+!repos/mamma/data/download_*.sh
+
+# Downloaded weights and large generated assets.
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.engine
+*.rrd
+*.ply
+*.c.ply
+*.mp4
+*.webm
+*.avi
+*.mov
+*.zip
+*.tar
+*.tar.gz
+
+# Per-machine settings and repository metadata from copied upstream trees.
+.env
+.env.local
+**/.git/
+.DS_Store
